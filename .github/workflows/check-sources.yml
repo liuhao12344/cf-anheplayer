@@ -37,11 +37,9 @@ jobs:
         id: mirror
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          # git add -A -- ':(glob)sources/一般/*.js' ':(glob)sources/优质/*.js' sources/lxmusic-release.json
         run: |
           python -B -X utf8 scripts/sync_lxmusic_release.py
-          
-          git add -A -- sources/lxmusic-release.json
+          git add -A -- ':(glob)sources/一般/*.js' ':(glob)sources/优质/*.js' sources/lxmusic-release.json
           if ! git diff --cached --quiet; then
             git diff --cached --binary --no-ext-diff --no-textconv > "$RUNNER_TEMP/lxmusic-release.patch"
             echo 'changed=true' >> "$GITHUB_OUTPUT"
