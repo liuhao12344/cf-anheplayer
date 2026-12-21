@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:05:47.694Z",
-  "nextCheckAt": "2026-12-21T21:06:00.541Z",
+  "generatedAt": "2026-12-21T17:16:13.804Z",
+  "nextCheckAt": "2026-12-21T21:16:43.906Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 12849,
+  "durationMs": 30103,
   "summary": {
-    "total": 1,
-    "available": 0,
+    "total": 2,
+    "available": 1,
     "partial": 1,
     "unavailable": 0,
     "untested": 0,
-    "platformsOk": 4,
-    "platformsTested": 5
+    "platformsOk": 9,
+    "platformsTested": 10
   },
   "sources": [
     {
@@ -40,7 +40,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 3593,
+          "ms": 5257,
           "error": "拉流失败：HTTP 410",
           "urlHost": null,
           "quality": "128k"
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5393,
+          "ms": 6491,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2957,
+          "ms": 3367,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 12498,
+          "ms": 15256,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,7 +84,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5662,
+          "ms": 29730,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -95,8 +95,8 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-21T17:05:47.950Z",
-      "durationMs": 12847,
+      "checkedAt": "2026-12-21T17:16:13.970Z",
+      "durationMs": 29952,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -192,6 +192,102 @@
           "at": "2026-12-21T17:05:47.694Z",
           "status": "partial",
           "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-21T17:16:13.804Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 5
+        }
+      ]
+    },
+    {
+      "id": "remote-Lumen",
+      "title": "Lumen-Music",
+      "name": "拾光音源",
+      "category": "在线",
+      "file": null,
+      "sourceUrl": "https://raw.githubusercontent.com/Miao-moe/Lumen-Music-Source/main/lumen.js",
+      "originUrl": "https://raw.githubusercontent.com/Miao-moe/Lumen-Music-Source/main/lumen.js",
+      "remote": true,
+      "version": "夏·立夏",
+      "author": "栀夏",
+      "description": "聚合五平台与 MF 转 LX 上游的自定义音源（夏·立夏版）｜拾った光を、歌に還す。",
+      "homepage": "https://github.com/Miao-moe/Lumen-Music-Source",
+      "expire": null,
+      "status": "available",
+      "initOk": true,
+      "initError": null,
+      "platforms": [
+        {
+          "key": "wy",
+          "name": "网易云",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 8852,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kw",
+          "name": "酷我",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 7270,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "tx",
+          "name": "QQ音乐",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 2695,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kg",
+          "name": "酷狗",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 3439,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "mg",
+          "name": "咪咕",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 5953,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        }
+      ],
+      "stats": {
+        "ok": 5,
+        "tested": 5,
+        "total": 5
+      },
+      "checkedAt": "2026-12-21T17:16:13.943Z",
+      "durationMs": 8924,
+      "history": [
+        {
+          "at": "2026-12-21T17:16:13.804Z",
+          "status": "available",
+          "ok": 5,
           "tested": 5
         }
       ]
