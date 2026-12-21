@@ -1,9 +1,5 @@
 ---
 import "../styles/global.css";
-import { GITHUB_REPO_URL as PC_REPO_URL } from "@/data/platforms";
-import { MOBILE_REPO_URL } from "@/data/mobile";
-import { IOS_REPO_URL } from "@/data/ios";
-import { DOWNLOADER_REPO_URL } from "@/data/downloader";
 import { absoluteUrl, siteBaseUrl } from "@/utils/url";
 
 export interface Props {
@@ -65,7 +61,7 @@ const organizationLd = {
   logo: absoluteUrl(Astro.site, "/logo.png"),
   description:
     "AnhePlayer（安禾播放器）是一套开源、免费、无广告的音乐软件系列，包含 Windows 桌面播放器、Android 移动端播放器、iOS 原生客户端（内测中）、轻量音乐下载器与洛雪音源可用性监测。",
-  sameAs: [PC_REPO_URL, MOBILE_REPO_URL, IOS_REPO_URL, DOWNLOADER_REPO_URL, "https://github.com/raclen/cf-anheplayer"],
+  sameAs: [ "https://github.com/raclen/cf-anheplayer"],
 };
 
 const websiteLd = {
