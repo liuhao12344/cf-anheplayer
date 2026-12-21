@@ -1,0 +1,17 @@
+---
+// 站点已收敛为单页：根路径自动跳转到音源状态页
+const target = "/sources/";
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={target} />
+    <title>正在跳转 · 洛雪音源状态监测</title>
+  </head>
+  <body>
+    <p>正在跳转到 <a href={target}>洛雪音源状态监测</a>…</p>
+  </body>
+</html>
