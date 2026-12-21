@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:16:38.418Z",
-  "nextCheckAt": "2026-12-21T18:20:14.022Z",
+  "generatedAt": "2026-12-21T14:58:16.601Z",
+  "nextCheckAt": "2026-12-21T18:58:44.594Z",
   "intervalHours": 4,
   "runner": "github-actions",
-  "checkScope": "all",
-  "durationMs": 215607,
+  "checkScope": "remote",
+  "durationMs": 27996,
   "summary": {
     "total": 26,
     "available": 1,
     "partial": 18,
     "unavailable": 7,
     "untested": 0,
-    "platformsOk": 49,
+    "platformsOk": 50,
     "platformsTested": 131
   },
   "sources": [
@@ -7454,7 +7454,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 3430,
+          "ms": 6110,
           "error": "拉流失败：HTTP 410",
           "urlHost": null,
           "quality": "128k"
@@ -7465,7 +7465,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1880,
+          "ms": 5675,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -7476,7 +7476,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1998,
+          "ms": 4357,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -7486,9 +7486,9 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 40001,
-          "error": "取流检测超时",
+          "ok": true,
+          "ms": 15551,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -7498,19 +7498,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 18123,
+          "ms": 27474,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 3,
+        "ok": 4,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-21T14:19:33.967Z",
-      "durationMs": 40210,
+      "checkedAt": "2026-12-21T14:58:16.974Z",
+      "durationMs": 27921,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -7570,6 +7570,12 @@
           "at": "2026-12-21T14:16:38.418Z",
           "status": "partial",
           "ok": 3,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-21T14:58:16.601Z",
+          "status": "partial",
+          "ok": 4,
           "tested": 5
         }
       ]
