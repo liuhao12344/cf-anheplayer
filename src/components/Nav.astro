@@ -1,136 +1,23 @@
 ---
-import { GITHUB_REPO_URL as PC_GITHUB_URL, QQ_GROUP } from "@/data/platforms";
-import { MOBILE_REPO_URL } from "@/data/mobile";
-import { IOS_REPO_URL } from "@/data/ios";
-import { DOWNLOADER_REPO_URL } from "@/data/downloader";
-import NavPlatformGroup from "./NavPlatformGroup.astro";
-
+// 音源状态单页版导航：只保留品牌入口与 GitHub 源码链接，不再指向已下线的产品页
 export interface Props {
-  current?: "pc" | "mobile" | "ios" | "downloader" | "sources";
+  current?: string;
   downloadHref?: string;
   githubUrl?: string;
 }
 
 const {
-  current = "pc",
-  downloadHref = "#download",
-  githubUrl = current === "mobile"
-    ? MOBILE_REPO_URL
-    : current === "ios"
-      ? IOS_REPO_URL
-      : current === "downloader"
-        ? DOWNLOADER_REPO_URL
-        : PC_GITHUB_URL,
+  githubUrl = "https://github.com/raclen/cf-anheplayer",
 } = Astro.props;
-
-// 导航栏内显式选择桌面版时跳过移动设备自动跳转；直接访问首页的行为不变。
-const desktopHome = "/?desktop=1";
-const platformGroups = [
-  {
-    key: "desktop",
-    label: "桌面版",
-    active: current === "pc",
-    options: [
-      { href: desktopHome, label: "Windows" },
-      { href: `${desktopHome}#desktop-linux`, label: "Linux", badge: "内测" },
-      { href: `${desktopHome}#desktop-macos`, label: "macOS", badge: "内测" },
-    ],
-  },
-  {
-    key: "mobile",
-    label: "移动端",
-    active: current === "mobile" || current === "ios",
-    options: [
-      { href: "/mobile/", label: "Android" },
-      { href: "/ios/", label: "iOS", badge: "内测" },
-    ],
-  },
-];
-
-const productLinks = [
-  { href: "/downloader/", key: "downloader", label: "音乐下载器" },
-  { href: "/sources/", key: "sources", label: "音源状态" },
-];
-
-const pageSections: Record<string, { href: string; label: string }[]> = {
-  pc: [
-    { href: "#features", label: "功能特性" },
-    { href: "#screenshots", label: "界面预览" },
-    { href: "#download", label: "立即下载" },
-    { href: "#plugins", label: "插件 & 主题" },
-  ],
-  mobile: [
-    { href: "#features", label: "移动特性" },
-    { href: "#screenshots", label: "真机截图" },
-    { href: "#download", label: "APK 下载" },
-    { href: "#guide", label: "导入音源" },
-  ],
-  ios: [
-    { href: "#screenshots", label: "界面预览" },
-    { href: "#download", label: "IPA 下载" },
-    { href: "#features", label: "核心特性" },
-    { href: "#guide", label: "侧载指引" },
-  ],
-  downloader: [
-    { href: "#features", label: "下载特性" },
-    { href: "#screenshots", label: "软件界面" },
-    { href: "#download", label: "单文件下载" },
-    { href: "#guide", label: "使用指南" },
-  ],
-  sources: [
-    { href: "#overview", label: "检测概览" },
-    { href: "#sources-list", label: "音源清单" },
-    { href: "/sources-status.json", label: "JSON 接口" },
-  ],
-};
-
-const currentSections = pageSections[current] || [];
-const logoSrc = current === "mobile" ? "/mobile-logo.webp" : current === "downloader" ? "/downloader-logo.png" : "/logo.png";
-const badgeText =
-  current === "mobile"
-    ? "Android"
-    : current === "ios"
-      ? "iOS Beta"
-      : current === "downloader"
-        ? "Downloader"
-        : current === "sources"
-          ? "Status"
-          : "";
 ---
 
 <header class="nav" id="nav">
   <div class="container nav-inner">
-    <a class="brand" href={current === "pc" || current === "mobile" || current === "ios" ? "#top" : "/"} aria-label="AnhePlayer 首页">
-      <img src={logoSrc} alt="AnhePlayer 安禾播放器 Logo" width="34" height="34" />
+    <a class="brand" href="/sources/" aria-label="洛雪音源状态监测">
+      <img src="/logo.png" alt="AnhePlayer 安禾播放器 Logo" width="34" height="34" />
       <span>AnhePlayer</span>
-      {badgeText && <span class="brand-badge">{badgeText}</span>}
+      <span class="brand-badge">音源状态</span>
     </a>
-
-    <nav class="nav-links" aria-label="系列产品导航">
-      {platformGroups.map(({ key, ...group }) => <NavPlatformGroup id={`nav-${key}-platforms`} {...group} />)}
-      {productLinks.map((p) => (
-        <a
-          href={p.href}
-          class:list={["nav-item", { active: p.key === current }]}
-        >
-          {p.label}
-        </a>
-      ))}
-      <span class="qq-group">
-        <button
-          class="qq-trigger"
-          type="button"
-          data-qq={QQ_GROUP}
-          aria-describedby="qq-tooltip-pc"
-        >
-          问题反馈
-        </button>
-        <span class="qq-tooltip" id="qq-tooltip-pc" role="tooltip">
-          <span class="qq-tip-default">QQ 群：<strong class="qq-number">{QQ_GROUP}</strong>（点击复制）</span>
-          <span class="qq-tip-copied" hidden aria-live="polite">已复制群号 {QQ_GROUP} ✓</span>
-        </span>
-      </span>
-    </nav>
 
     <div class="nav-actions">
       <a
@@ -147,246 +34,18 @@ const badgeText =
           ></path>
         </svg>
       </a>
-      {downloadHref && (
-        <a class="btn btn-primary btn-sm download-cta" href={downloadHref}>
-          下载
-        </a>
-      )}
-      <button
-        class="nav-toggle"
-        id="nav-toggle"
-        aria-label="打开菜单"
-        aria-expanded="false"
-        aria-controls="nav-mobile"
-      >
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </div>
-
-  <nav class="nav-mobile" id="nav-mobile" aria-label="移动导航" hidden>
-    <div class="nav-mobile-section">
-      <span class="nav-mobile-heading">安禾播放器系列</span>
-      <div class="nav-mobile-grid">
-        {platformGroups.map(({ key, ...group }) => <NavPlatformGroup id={`nav-handset-${key}-platforms`} {...group} />)}
-        {productLinks.map((p) => (
-          <a
-            href={p.href}
-            class:list={["nav-mobile-product", { active: p.key === current }]}
-          >
-            {p.label}
-          </a>
-        ))}
-      </div>
-    </div>
-    {currentSections.length > 0 && (
-      <div class="nav-mobile-section">
-        <span class="nav-mobile-heading">本页快速直达</span>
-        <div class="nav-mobile-links">
-          {currentSections.map((s) => (
-            <a href={s.href} class="nav-mobile-link">{s.label}</a>
-          ))}
-        </div>
-      </div>
-    )}
-    <div class="nav-mobile-section">
-      <span class="nav-mobile-heading">问题反馈</span>
-      <div class="nav-mobile-qq">
-        QQ 群：<strong class="qq-number">{QQ_GROUP}</strong>
-      </div>
-    </div>
-    <a href={githubUrl} target="_blank" rel="noopener" class="nav-mobile-link github-link">
-      在 GitHub 查看项目源码 →
-    </a>
-  </nav>
 </header>
 
 <script>
   const nav = document.getElementById("nav");
-  const toggle = document.getElementById("nav-toggle");
-  const mobile = document.getElementById("nav-mobile");
-  const platformGroups = Array.from(nav?.querySelectorAll<HTMLElement>("[data-platform-nav]") ?? []);
-  const closePlatformGroups = () => {
-    for (const group of platformGroups) {
-      const menu = group.querySelector("details");
-      if (menu) menu.open = false;
-    }
-  };
-
-  // 同一时间只展开所在入口；点击菜单以外和按 Escape 均可关闭。
-  for (const group of platformGroups) {
-    const menu = group.querySelector("details");
-    const arrow = menu?.querySelector("summary");
-    menu?.addEventListener("toggle", () => {
-      if (!menu.open) return;
-      for (const other of platformGroups) {
-        const otherMenu = other !== group && other.querySelector("details");
-        if (otherMenu) otherMenu.open = false;
-      }
-    });
-    menu?.addEventListener("keydown", (event) => {
-      if (event.key !== "Escape" || !menu.open) return;
-      event.preventDefault();
-      menu.open = false;
-      arrow?.focus();
-    });
-    menu?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closePlatformGroups));
-  }
-
-  document.addEventListener("click", (event) => {
-    if (!(event.target instanceof Node)) return;
-    const target = event.target;
-    if (!platformGroups.some((group) => group.contains(target))) closePlatformGroups();
-  });
-
-  const onScroll = () => {
-    if (!nav) return;
-    nav.classList.toggle("scrolled", window.scrollY > 8);
-  };
+  const onScroll = () => nav?.classList.toggle("scrolled", window.scrollY > 8);
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
-
-  const closeMenu = () => {
-    if (!toggle || !mobile) return;
-    closePlatformGroups();
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.setAttribute("aria-label", "打开菜单");
-    mobile.hidden = true;
-    nav?.classList.remove("menu-open");
-  };
-
-  toggle?.addEventListener("click", () => {
-    if (!mobile) return;
-    const open = toggle.getAttribute("aria-expanded") === "true";
-    if (open) {
-      closeMenu();
-    } else {
-      toggle.setAttribute("aria-expanded", "true");
-      toggle.setAttribute("aria-label", "关闭菜单");
-      mobile.hidden = false;
-      nav?.classList.add("menu-open");
-    }
-  });
-
-  mobile?.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
-
-  // PC 端：点击「问题反馈」复制群号（移动端不绑定该交互）
-  const qqTrigger = document.querySelector<HTMLButtonElement>(".qq-trigger");
-  const qqTipDefault = document.querySelector<HTMLElement>(".qq-tip-default");
-  const qqTipCopied = document.querySelector<HTMLElement>(".qq-tip-copied");
-  let copyTimer: ReturnType<typeof setTimeout> | undefined;
-
-  qqTrigger?.addEventListener("click", async () => {
-    const group = qqTrigger.dataset.qq ?? "";
-    if (!group) return;
-
-    try {
-      await navigator.clipboard.writeText(group);
-    } catch {
-      // 非安全上下文（如局域网 http）下的兜底复制
-      const ta = document.createElement("textarea");
-      ta.value = group;
-      ta.setAttribute("readonly", "");
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand("copy");
-      ta.remove();
-    }
-
-    if (qqTipDefault) qqTipDefault.hidden = true;
-    if (qqTipCopied) qqTipCopied.hidden = false;
-    clearTimeout(copyTimer);
-    copyTimer = setTimeout(() => {
-      if (qqTipDefault) qqTipDefault.hidden = false;
-      if (qqTipCopied) qqTipCopied.hidden = true;
-    }, 2000);
-  });
 </script>
 
 <style>
-  .qq-number {
-    font-family: var(--font-mono);
-    letter-spacing: 0.04em;
-  }
-
-  /* 导航栏「群友交流」按钮 + 悬停群号气泡 */
-  .qq-group {
-    position: relative;
-    display: inline-flex;
-  }
-
-  .qq-trigger {
-    font: inherit;
-    font-size: 0.92rem;
-    font-weight: 500;
-    color: var(--ink);
-    opacity: 0.72;
-    background: transparent;
-    border: none;
-    padding: 6px 14px;
-    border-radius: var(--radius-pill);
-    cursor: pointer;
-    white-space: nowrap;
-    transition: all 0.2s ease;
-  }
-
-  .qq-trigger:hover {
-    opacity: 1;
-    background: rgba(0, 0, 0, 0.04);
-  }
-
-  .qq-tooltip {
-    position: absolute;
-    top: calc(100% + 10px);
-    left: 50%;
-    z-index: 60;
-    padding: 8px 14px;
-    background: var(--ink);
-    color: var(--on-primary);
-    font-size: 0.82rem;
-    white-space: nowrap;
-    border-radius: var(--radius-md);
-    box-shadow: var(--shadow-md);
-    pointer-events: none;
-    opacity: 0;
-    visibility: hidden;
-    transform: translate(-50%, -4px);
-    transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
-  }
-
-  .qq-tooltip::before {
-    content: "";
-    position: absolute;
-    bottom: 100%;
-    left: 50%;
-    transform: translateX(-50%);
-    border: 5px solid transparent;
-    border-bottom-color: var(--ink);
-  }
-
-  .qq-group:hover .qq-tooltip,
-  .qq-group:focus-within .qq-tooltip {
-    opacity: 1;
-    visibility: visible;
-    transform: translate(-50%, 0);
-  }
-
-  .qq-tip-copied {
-    color: var(--block-lime);
-    font-weight: 600;
-  }
-
-  .nav-mobile-qq {
-    padding: 10px 12px;
-    background: var(--surface-soft);
-    border: 1px solid var(--hairline-soft);
-    border-radius: var(--radius-md);
-    font-size: 0.9rem;
-    color: var(--ink);
-  }
-
   .nav {
     position: sticky;
     top: 0;
@@ -398,8 +57,7 @@ const badgeText =
     border-bottom: 1px solid transparent;
   }
 
-  .nav.scrolled,
-  .nav.menu-open {
+  .nav.scrolled {
     background: rgba(255, 255, 255, 0.94);
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
@@ -442,41 +100,6 @@ const badgeText =
     letter-spacing: 0.04em;
   }
 
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    margin-inline: auto;
-    background: rgba(0, 0, 0, 0.03);
-    padding: 4px;
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--hairline-soft);
-  }
-
-  .nav-item {
-    color: var(--ink);
-    opacity: 0.72;
-    font-size: 0.92rem;
-    font-weight: 500;
-    padding: 6px 14px;
-    border-radius: var(--radius-pill);
-    transition: all 0.2s ease;
-    white-space: nowrap;
-  }
-
-  .nav-item:hover {
-    opacity: 1;
-    background: rgba(0, 0, 0, 0.04);
-  }
-
-  .nav-item.active {
-    opacity: 1;
-    font-weight: 600;
-    background: var(--canvas);
-    color: var(--ink);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-  }
-
   .nav-actions {
     display: flex;
     align-items: center;
@@ -500,142 +123,5 @@ const badgeText =
   .icon-link:hover {
     opacity: 1;
     transform: translateY(-1px);
-  }
-
-  .nav-toggle {
-    display: none;
-    flex-direction: column;
-    justify-content: center;
-    gap: 5px;
-    width: 40px;
-    height: 40px;
-    background: var(--canvas);
-    border: 1px solid var(--hairline);
-    border-radius: var(--radius-md);
-  }
-
-  .nav-toggle span {
-    display: block;
-    width: 18px;
-    height: 2px;
-    margin-inline: auto;
-    background: var(--ink);
-    border-radius: 2px;
-    transition: 0.2s ease;
-  }
-
-  .nav-toggle[aria-expanded="true"] span:nth-child(1) {
-    transform: translateY(7px) rotate(45deg);
-  }
-
-  .nav-toggle[aria-expanded="true"] span:nth-child(2) {
-    opacity: 0;
-  }
-
-  .nav-toggle[aria-expanded="true"] span:nth-child(3) {
-    transform: translateY(-7px) rotate(-45deg);
-  }
-
-  .nav-mobile {
-    position: absolute;
-    top: var(--nav-h);
-    left: 0;
-    right: 0;
-    display: none;
-    flex-direction: column;
-    padding: 16px 20px 24px;
-    background: rgba(255, 255, 255, 0.98);
-    -webkit-backdrop-filter: blur(14px);
-    backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--hairline);
-    box-shadow: var(--shadow-lg);
-    gap: 18px;
-  }
-
-  .nav-mobile[hidden] {
-    display: none;
-  }
-
-  .nav-mobile-section {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .nav-mobile-heading {
-    font-size: 0.76rem;
-    font-weight: 600;
-    color: var(--ink);
-    opacity: 0.45;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-
-  .nav-mobile-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 8px;
-  }
-
-  .nav-mobile-product {
-    padding: 10px 12px;
-    background: var(--surface-soft);
-    border-radius: var(--radius-md);
-    color: var(--ink);
-    font-size: 0.9rem;
-    font-weight: 500;
-    text-align: center;
-    border: 1px solid var(--hairline-soft);
-    transition: all 0.2s ease;
-  }
-
-  .nav-mobile-product.active {
-    background: var(--primary);
-    color: var(--on-primary);
-    font-weight: 600;
-    border-color: var(--primary);
-  }
-
-  .nav-mobile-links {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .nav-mobile-link {
-    padding: 11px 6px;
-    color: var(--ink);
-    opacity: 0.75;
-    border-bottom: 1px solid var(--hairline-soft);
-    font-size: 0.92rem;
-    font-weight: 500;
-  }
-
-  .nav-mobile-link:hover {
-    opacity: 1;
-  }
-
-  .github-link {
-    color: var(--ink);
-    font-weight: 600;
-    border-bottom: none;
-    padding-top: 6px;
-  }
-
-  @media (max-width: 960px) {
-    .nav-links {
-      display: none;
-    }
-    .nav-toggle {
-      display: flex;
-    }
-    .nav-mobile:not([hidden]) {
-      display: flex;
-    }
-  }
-
-  @media (max-width: 480px) {
-    .download-cta {
-      display: none;
-    }
   }
 </style>
