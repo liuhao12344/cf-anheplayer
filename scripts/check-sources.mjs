@@ -574,7 +574,9 @@ async function main() {
 
   // 局部复测只更新命中的音源，不能把其他已检测记录从页面删掉。
   const checkedIds = new Set(checkedRecords.map((record) => record.id))
-  const records = ONLY || REMOTE_ONLY
+  // const records = ONLY || REMOTE_ONLY
+  const records = ONLY 
+    
     ? [...checkedRecords, ...[...previous.values()].filter((record) => !checkedIds.has(record.id))]
     : checkedRecords
 
