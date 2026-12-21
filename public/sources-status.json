@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:16:13.804Z",
-  "nextCheckAt": "2026-12-21T21:16:43.906Z",
+  "generatedAt": "2026-12-21T18:39:36.837Z",
+  "nextCheckAt": "2026-12-21T22:39:49.922Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 30103,
+  "durationMs": 13087,
   "summary": {
     "total": 2,
-    "available": 1,
-    "partial": 1,
+    "available": 2,
+    "partial": 0,
     "unavailable": 0,
     "untested": 0,
-    "platformsOk": 9,
+    "platformsOk": 10,
     "platformsTested": 10
   },
   "sources": [
@@ -30,7 +30,7 @@
       "description": "交流群组:https://t.me/yus_share",
       "homepage": "https://github.com/lyswhut/lx-music-desktop",
       "expire": null,
-      "status": "partial",
+      "status": "available",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -39,9 +39,9 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 5257,
-          "error": "拉流失败：HTTP 410",
+          "ok": true,
+          "ms": 4909,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 6491,
+          "ms": 4944,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3367,
+          "ms": 2459,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 15256,
+          "ms": 12634,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,19 +84,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 29730,
+          "ms": 12155,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 5,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-21T17:16:13.970Z",
-      "durationMs": 29952,
+      "checkedAt": "2026-12-21T18:39:37.076Z",
+      "durationMs": 12922,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -199,6 +199,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 5
+        },
+        {
+          "at": "2026-12-21T18:39:36.837Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
         }
       ]
     },
@@ -226,7 +232,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 8852,
+          "ms": 8724,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -237,7 +243,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 7270,
+          "ms": 2732,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -248,7 +254,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2695,
+          "ms": 1997,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -259,7 +265,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3439,
+          "ms": 2499,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -270,7 +276,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5953,
+          "ms": 3848,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -281,11 +287,17 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-21T17:16:13.943Z",
-      "durationMs": 8924,
+      "checkedAt": "2026-12-21T18:39:37.036Z",
+      "durationMs": 8889,
       "history": [
         {
           "at": "2026-12-21T17:16:13.804Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-21T18:39:36.837Z",
           "status": "available",
           "ok": 5,
           "tested": 5
