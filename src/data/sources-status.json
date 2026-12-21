@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:00:24.720Z",
-  "nextCheckAt": "2026-12-21T21:00:37.767Z",
+  "generatedAt": "2026-12-21T17:05:47.694Z",
+  "nextCheckAt": "2026-12-21T21:06:00.541Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 13051,
+  "durationMs": 12849,
   "summary": {
     "total": 1,
     "available": 0,
@@ -40,7 +40,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5267,
+          "ms": 3593,
           "error": "拉流失败：HTTP 410",
           "urlHost": null,
           "quality": "128k"
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 6894,
+          "ms": 5393,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 4207,
+          "ms": 2957,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 12579,
+          "ms": 12498,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,7 +84,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 7223,
+          "ms": 5662,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -95,8 +95,8 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-21T17:00:25.052Z",
-      "durationMs": 13047,
+      "checkedAt": "2026-12-21T17:05:47.950Z",
+      "durationMs": 12847,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -184,6 +184,12 @@
         },
         {
           "at": "2026-12-21T17:00:24.720Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-21T17:05:47.694Z",
           "status": "partial",
           "ok": 4,
           "tested": 5
