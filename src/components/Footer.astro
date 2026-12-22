@@ -8,9 +8,9 @@ const SITE_REPO = "https://github.com/raclen/cf-anheplayer";
     <div class="footer-inner">
       <div class="footer-brand">
         <img src="/logo.png" alt="AnhePlayer" width="36" height="36" />
-        <span class="footer-name">洛雪音源状态监测</span>
+        <span class="footer-name">&nbsp;洛雪音源状态监测</span>
         <p class="footer-desc">
-          每 4 小时自动检测洛雪音乐自定义音源的拉流可用性，结果随本页与公开 JSON 接口同步更新。
+          每 1 小时自动检测洛雪音乐自定义音源的拉流可用性，结果随本页与公开 JSON 接口同步更新。
         </p>
       </div>
 
@@ -30,7 +30,7 @@ const SITE_REPO = "https://github.com/raclen/cf-anheplayer";
     </div>
 
     <div class="footer-bottom">
-      <p href="https://lx-timer.lx123.eu.cc/dispatch">本项目所有代码均基于开源协议提供<br>仅供个人学习与音频技术交流</p>
+      <a href="https://lx-timer.lx123.eu.cc/dispatch" style="font-size: .85rem;opacity: .5;">本项目所有代码均基于开源协议提供<br>仅供个人学习与音频技术交流</a>
     </div>
   </div>
 </footer>
@@ -50,13 +50,14 @@ const SITE_REPO = "https://github.com/raclen/cf-anheplayer";
   }
 
   .footer-brand {
-    max-width: 320px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
   }
 
   .footer-brand img {
     border-radius: var(--radius-sm);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-    margin-bottom: 14px;
   }
 
   .footer-name {
