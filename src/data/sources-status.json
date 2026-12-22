@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T12:50:19.583Z",
-  "nextCheckAt": "2026-12-22T16:50:48.789Z",
+  "generatedAt": "2026-12-22T12:51:16.463Z",
+  "nextCheckAt": "2026-12-22T16:51:38.973Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 29207,
+  "durationMs": 22511,
   "summary": {
     "total": 2,
     "available": 1,
     "partial": 1,
     "unavailable": 0,
     "untested": 0,
-    "platformsOk": 7,
+    "platformsOk": 8,
     "platformsTested": 10
   },
   "sources": [
@@ -40,7 +40,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 6404,
+          "ms": 7008,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 8886,
+          "ms": 11656,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 28907,
+          "ms": 5991,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 15631,
+          "ms": 16559,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,7 +84,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 21195,
+          "ms": 22102,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -95,8 +95,8 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T12:50:19.787Z",
-      "durationMs": 29153,
+      "checkedAt": "2026-12-22T12:51:16.816Z",
+      "durationMs": 22498,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -243,7 +243,7 @@
           "tested": 5
         },
         {
-          "at": "2026-12-22T12:50:19.583Z",
+          "at": "2026-12-22T12:51:16.463Z",
           "status": "available",
           "ok": 5,
           "tested": 5
@@ -274,8 +274,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 9955,
-          "error": "取流检测失败：HTTP 521",
+          "ms": 11901,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -285,8 +285,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5904,
-          "error": "取流检测网络失败：ENOTFOUND",
+          "ms": 6119,
+          "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         },
@@ -296,7 +296,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2625,
+          "ms": 2740,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -306,9 +306,9 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 8141,
-          "error": "取流检测失败",
+          "ok": true,
+          "ms": 3404,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -318,19 +318,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 4246,
+          "ms": 7883,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 2,
+        "ok": 3,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T12:50:19.693Z",
-      "durationMs": 10042,
+      "checkedAt": "2026-12-22T12:51:16.675Z",
+      "durationMs": 12092,
       "history": [
         {
           "at": "2026-12-21T17:16:13.804Z",
@@ -381,9 +381,9 @@
           "tested": 5
         },
         {
-          "at": "2026-12-22T12:50:19.583Z",
+          "at": "2026-12-22T12:51:16.463Z",
           "status": "partial",
-          "ok": 2,
+          "ok": 3,
           "tested": 5
         }
       ]
