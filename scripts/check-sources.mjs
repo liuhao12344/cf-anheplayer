@@ -45,7 +45,7 @@ const PLATFORM_TIMEOUT = Math.max(5000, Number(getArg('platform-timeout', '20000
 const INIT_TIMEOUT = Math.max(5000, Number(getArg('init-timeout', '12000')) || 12000)
 const VERIFY_STREAM = !hasFlag('no-verify')
 const ONLY = getArg('only', '')
-const INTERVAL_HOURS = 4
+const INTERVAL_HOURS = 1
 const HISTORY_LIMIT = 42 // 7 天 × 每天 6 次
 
 /** 平台显示名 */
