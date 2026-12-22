@@ -1,21 +1,402 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T14:00:54.844Z",
-  "nextCheckAt": "2026-12-22T15:01:21.585Z",
+  "generatedAt": "2026-12-22T14:36:56.077Z",
+  "nextCheckAt": "2026-12-22T15:37:36.681Z",
   "intervalHours": 1,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 26742,
+  "durationMs": 40607,
   "summary": {
-    "total": 2,
-    "available": 1,
-    "partial": 1,
+    "total": 4,
+    "available": 0,
+    "partial": 4,
     "unavailable": 0,
     "untested": 0,
     "platformsOk": 8,
-    "platformsTested": 10
+    "platformsTested": 21
   },
   "sources": [
+    {
+      "id": "remote-jiexiang",
+      "title": "杰翔音源",
+      "name": "杰翔聚合音源",
+      "category": "在线",
+      "file": null,
+      "sourceUrl": "https://raw.githubusercontent.com/haonanren118/jiexiang-Music-Source/main/杰翔音乐源.js",
+      "originUrl": "https://raw.githubusercontent.com/haonanren118/jiexiang-Music-Source/main/杰翔音乐源.js",
+      "remote": true,
+      "version": "2.4.8",
+      "author": "https://qm.qq.com/cgi-bin/qm/qr?k=dEBGYbmu1lIRp7bAgHFim0W1uDsYl9v5&jump_from=webapi&authKey=fmTG96MhfqDQ5KARA/OvnuWAigCAloClvYhtSiEQd0jQneXmGons54BwlAh1+bUi",
+      "description": "全平台支持flac，wy，qq，kg支持母带；kw 仅保留官方后端，且最高 320k mp3（官方无损档文件坏帧）；kg 无损档同样锁 320k mp3；2.4.4 起 kw/wy 直链自动走 https 并带后端熔断，弱网更稳",
+      "homepage": "https://github.com/baiji6/molanyinyueyuan",
+      "expire": null,
+      "status": "partial",
+      "initOk": true,
+      "initError": null,
+      "platforms": [
+        {
+          "key": "tx",
+          "name": "QQ音乐",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 3977,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "wy",
+          "name": "网易云",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 11940,
+          "error": "拉流返回非音频内容",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kw",
+          "name": "酷我",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 2814,
+          "error": "取流检测失败",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kg",
+          "name": "酷狗",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 3068,
+          "error": "取流检测网络失败：ENOTFOUND",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "mg",
+          "name": "咪咕",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 12540,
+          "error": "取流检测失败：HTTP 429",
+          "urlHost": null,
+          "quality": "128k"
+        }
+      ],
+      "stats": {
+        "ok": 1,
+        "tested": 5,
+        "total": 5
+      },
+      "checkedAt": "2026-12-22T14:37:10.882Z",
+      "durationMs": 13309,
+      "history": [
+        {
+          "at": "2026-12-22T14:36:56.077Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 5
+        }
+      ]
+    },
+    {
+      "id": "remote-molan",
+      "title": "墨澜音乐源",
+      "name": "墨澜聚合音源",
+      "category": "在线",
+      "file": null,
+      "sourceUrl": "https://raw.githubusercontent.com/baiji6/molanyinyueyuan/main/墨澜音乐源v2.4.0.js",
+      "originUrl": "https://raw.githubusercontent.com/baiji6/molanyinyueyuan/main/墨澜音乐源v2.4.0.js",
+      "remote": true,
+      "version": "2.4.0",
+      "author": "白姬9527(2449067834)",
+      "description": "全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐",
+      "homepage": "https://github.com/baiji6/molanyinyueyuan",
+      "expire": null,
+      "status": "partial",
+      "initOk": true,
+      "initError": null,
+      "platforms": [
+        {
+          "key": "tx",
+          "name": "QQ音乐",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 2395,
+          "error": "拉流失败：HTTP 403",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "wy",
+          "name": "网易云",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 1012,
+          "error": "取流检测失败",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kw",
+          "name": "酷我",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 1543,
+          "error": "取流检测失败：HTTP 403",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kg",
+          "name": "酷狗",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 6289,
+          "error": "取流检测网络失败：ENOTFOUND",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "mg",
+          "name": "咪咕",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 16019,
+          "error": "取流检测网络失败：ENOTFOUND",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "qs",
+          "name": "汽水",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 4028,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "sd",
+          "name": "sd",
+          "declared": true,
+          "tested": false,
+          "ok": false,
+          "ms": null,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "joox",
+          "name": "joox",
+          "declared": true,
+          "tested": false,
+          "ok": false,
+          "ms": null,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        }
+      ],
+      "stats": {
+        "ok": 1,
+        "tested": 6,
+        "total": 8
+      },
+      "checkedAt": "2026-12-22T14:37:20.606Z",
+      "durationMs": 16137,
+      "history": [
+        {
+          "at": "2026-12-22T14:36:56.077Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 6
+        }
+      ]
+    },
+    {
+      "id": "remote-Lumen",
+      "title": "拾光音源",
+      "name": "拾光音源",
+      "category": "在线",
+      "file": null,
+      "sourceUrl": "https://raw.githubusercontent.com/Miao-moe/Lumen-Music-Source/main/lumen.js",
+      "originUrl": "https://raw.githubusercontent.com/Miao-moe/Lumen-Music-Source/main/lumen.js",
+      "remote": true,
+      "version": "夏·立夏",
+      "author": "栀夏",
+      "description": "聚合五平台与 MF 转 LX 上游的自定义音源（夏·立夏版）｜拾った光を、歌に還す。",
+      "homepage": "https://github.com/Miao-moe/Lumen-Music-Source",
+      "expire": null,
+      "status": "partial",
+      "initOk": true,
+      "initError": null,
+      "platforms": [
+        {
+          "key": "wy",
+          "name": "网易云",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 13818,
+          "error": "取流检测超时",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kw",
+          "name": "酷我",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 7001,
+          "error": "取流检测网络失败：ETIMEDOUT",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "tx",
+          "name": "QQ音乐",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 3047,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "kg",
+          "name": "酷狗",
+          "declared": true,
+          "tested": true,
+          "ok": false,
+          "ms": 9546,
+          "error": "取流检测失败：HTTP 429",
+          "urlHost": null,
+          "quality": "128k"
+        },
+        {
+          "key": "mg",
+          "name": "咪咕",
+          "declared": true,
+          "tested": true,
+          "ok": true,
+          "ms": 7272,
+          "error": null,
+          "urlHost": null,
+          "quality": "128k"
+        }
+      ],
+      "stats": {
+        "ok": 2,
+        "tested": 5,
+        "total": 5
+      },
+      "checkedAt": "2026-12-22T14:36:56.297Z",
+      "durationMs": 13999,
+      "history": [
+        {
+          "at": "2026-12-21T17:16:13.804Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-21T18:39:36.837Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T04:07:29.479Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T04:39:06.527Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T06:53:42.036Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T07:22:32.619Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T09:26:12.544Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T12:34:36.253Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T12:51:16.463Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T13:00:57.438Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T13:02:24.784Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T13:16:23.287Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T14:00:54.844Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T14:36:56.077Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        }
+      ]
+    },
     {
       "id": "remote-fish",
       "title": "fish_music",
@@ -30,7 +411,7 @@
       "description": "交流群组:https://t.me/yus_share",
       "homepage": "https://github.com/lyswhut/lx-music-desktop",
       "expire": null,
-      "status": "available",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -39,9 +420,9 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 9159,
-          "error": null,
+          "ok": false,
+          "ms": 17312,
+          "error": "拉流失败：HTTP 410",
           "urlHost": null,
           "quality": "128k"
         },
@@ -51,7 +432,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 14485,
+          "ms": 15013,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +443,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 10035,
+          "ms": 17681,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +454,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 16161,
+          "ms": 18767,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,19 +465,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 26440,
+          "ms": 24109,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 5,
+        "ok": 4,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T14:00:55.091Z",
-      "durationMs": 26729,
+      "checkedAt": "2026-12-22T14:36:56.325Z",
+      "durationMs": 24451,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -271,167 +652,11 @@
           "status": "available",
           "ok": 5,
           "tested": 5
-        }
-      ]
-    },
-    {
-      "id": "remote-Lumen",
-      "title": "Lumen-Music",
-      "name": "拾光音源",
-      "category": "在线",
-      "file": null,
-      "sourceUrl": "https://raw.githubusercontent.com/Miao-moe/Lumen-Music-Source/main/lumen.js",
-      "originUrl": "https://raw.githubusercontent.com/Miao-moe/Lumen-Music-Source/main/lumen.js",
-      "remote": true,
-      "version": "夏·立夏",
-      "author": "栀夏",
-      "description": "聚合五平台与 MF 转 LX 上游的自定义音源（夏·立夏版）｜拾った光を、歌に還す。",
-      "homepage": "https://github.com/Miao-moe/Lumen-Music-Source",
-      "expire": null,
-      "status": "partial",
-      "initOk": true,
-      "initError": null,
-      "platforms": [
-        {
-          "key": "wy",
-          "name": "网易云",
-          "declared": true,
-          "tested": true,
-          "ok": true,
-          "ms": 8849,
-          "error": null,
-          "urlHost": null,
-          "quality": "128k"
         },
         {
-          "key": "kw",
-          "name": "酷我",
-          "declared": true,
-          "tested": true,
-          "ok": false,
-          "ms": 7002,
-          "error": "取流检测失败：HTTP 429",
-          "urlHost": null,
-          "quality": "128k"
-        },
-        {
-          "key": "tx",
-          "name": "QQ音乐",
-          "declared": true,
-          "tested": true,
-          "ok": true,
-          "ms": 5193,
-          "error": null,
-          "urlHost": null,
-          "quality": "128k"
-        },
-        {
-          "key": "kg",
-          "name": "酷狗",
-          "declared": true,
-          "tested": true,
-          "ok": false,
-          "ms": 14002,
-          "error": "取流检测超时",
-          "urlHost": null,
-          "quality": "128k"
-        },
-        {
-          "key": "mg",
-          "name": "咪咕",
-          "declared": true,
-          "tested": true,
-          "ok": true,
-          "ms": 5575,
-          "error": null,
-          "urlHost": null,
-          "quality": "128k"
-        }
-      ],
-      "stats": {
-        "ok": 3,
-        "tested": 5,
-        "total": 5
-      },
-      "checkedAt": "2026-12-22T14:00:54.954Z",
-      "durationMs": 14095,
-      "history": [
-        {
-          "at": "2026-12-21T17:16:13.804Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-21T18:39:36.837Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T04:07:29.479Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T04:39:06.527Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T06:53:42.036Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T07:22:32.619Z",
-          "status": "partial",
-          "ok": 3,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T09:26:12.544Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T12:34:36.253Z",
+          "at": "2026-12-22T14:36:56.077Z",
           "status": "partial",
           "ok": 4,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T12:51:16.463Z",
-          "status": "partial",
-          "ok": 3,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T13:00:57.438Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T13:02:24.784Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T13:16:23.287Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
-        {
-          "at": "2026-12-22T14:00:54.844Z",
-          "status": "partial",
-          "ok": 3,
           "tested": 5
         }
       ]
