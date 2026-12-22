@@ -170,7 +170,7 @@ const faqItems = SOURCES_FAQ;
           <span class="pulse" aria-hidden="true"></span>
           <span>最后检测 <b>{fmtFull(status?.generatedAt)}</b></span>
           <span class="meta-sep">/</span>
-          <span>下次预计 <b>{fmtFull(status?.nextCheckAt)}</b></span>
+          <spanclass="xcyj">下次预计 <b>{fmtFull(status?.nextCheckAt)}</b></span>
         </div>
       </div>
     </section>
@@ -1234,6 +1234,9 @@ const faqItems = SOURCES_FAQ;
     @media (max-width: 640px) {
       .meta-sep {
         display: none;
+      }
+      .xcyj {
+        margin-left: 22px;
       }
       .status-nav-links {
         gap: 14px;
