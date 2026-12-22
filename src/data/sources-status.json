@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:00:57.438Z",
-  "nextCheckAt": "2026-12-22T17:01:21.342Z",
+  "generatedAt": "2026-12-22T13:02:24.784Z",
+  "nextCheckAt": "2026-12-22T17:03:05.003Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 23906,
+  "durationMs": 40221,
   "summary": {
     "total": 2,
-    "available": 1,
-    "partial": 1,
+    "available": 0,
+    "partial": 2,
     "unavailable": 0,
     "untested": 0,
-    "platformsOk": 7,
+    "platformsOk": 6,
     "platformsTested": 10
   },
   "sources": [
@@ -30,7 +30,7 @@
       "description": "交流群组:https://t.me/yus_share",
       "homepage": "https://github.com/lyswhut/lx-music-desktop",
       "expire": null,
-      "status": "available",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -40,7 +40,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 8570,
+          "ms": 9753,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 9882,
+          "ms": 11201,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 14868,
+          "ms": 28437,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -72,9 +72,9 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 15991,
-          "error": null,
+          "ok": false,
+          "ms": 40005,
+          "error": "取流检测超时",
           "urlHost": null,
           "quality": "128k"
         },
@@ -84,19 +84,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 23592,
+          "ms": 21798,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 5,
+        "ok": 4,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T13:00:57.647Z",
-      "durationMs": 23885,
+      "checkedAt": "2026-12-22T13:02:24.902Z",
+      "durationMs": 40201,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -253,6 +253,12 @@
           "status": "available",
           "ok": 5,
           "tested": 5
+        },
+        {
+          "at": "2026-12-22T13:02:24.784Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 5
         }
       ]
     },
@@ -280,8 +286,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 12522,
-          "error": "取流检测失败",
+          "ms": 13476,
+          "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         },
@@ -291,8 +297,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 7002,
-          "error": "取流检测网络失败：ENOTFOUND",
+          "ms": 5897,
+          "error": "取流检测网络失败：ETIMEDOUT",
           "urlHost": null,
           "quality": "128k"
         },
@@ -302,7 +308,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2736,
+          "ms": 2843,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -313,8 +319,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 11397,
-          "error": "取流检测失败：HTTP 429",
+          "ms": 11502,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -324,7 +330,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5206,
+          "ms": 5463,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -335,8 +341,8 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T13:00:57.560Z",
-      "durationMs": 12607,
+      "checkedAt": "2026-12-22T13:02:24.869Z",
+      "durationMs": 13526,
       "history": [
         {
           "at": "2026-12-21T17:16:13.804Z",
@@ -394,6 +400,12 @@
         },
         {
           "at": "2026-12-22T13:00:57.438Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T13:02:24.784Z",
           "status": "partial",
           "ok": 2,
           "tested": 5
