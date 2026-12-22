@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T12:34:36.253Z",
-  "nextCheckAt": "2026-12-22T16:34:59.636Z",
+  "generatedAt": "2026-12-22T12:50:19.583Z",
+  "nextCheckAt": "2026-12-22T16:50:48.789Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 23385,
+  "durationMs": 29207,
   "summary": {
     "total": 2,
     "available": 1,
     "partial": 1,
     "unavailable": 0,
     "untested": 0,
-    "platformsOk": 9,
+    "platformsOk": 7,
     "platformsTested": 10
   },
   "sources": [
@@ -40,7 +40,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 7814,
+          "ms": 6404,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 7718,
+          "ms": 8886,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 6537,
+          "ms": 28907,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 18437,
+          "ms": 15631,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,7 +84,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 23123,
+          "ms": 21195,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -95,8 +95,8 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T12:34:36.438Z",
-      "durationMs": 23367,
+      "checkedAt": "2026-12-22T12:50:19.787Z",
+      "durationMs": 29153,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -241,6 +241,12 @@
           "status": "available",
           "ok": 5,
           "tested": 5
+        },
+        {
+          "at": "2026-12-22T12:50:19.583Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
         }
       ]
     },
@@ -268,8 +274,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 9736,
-          "error": "取流检测失败：HTTP 403",
+          "ms": 9955,
+          "error": "取流检测失败：HTTP 521",
           "urlHost": null,
           "quality": "128k"
         },
@@ -278,9 +284,9 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 4295,
-          "error": null,
+          "ok": false,
+          "ms": 5904,
+          "error": "取流检测网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
         },
@@ -290,7 +296,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3155,
+          "ms": 2625,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -300,9 +306,9 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 4183,
-          "error": null,
+          "ok": false,
+          "ms": 8141,
+          "error": "取流检测失败",
           "urlHost": null,
           "quality": "128k"
         },
@@ -312,19 +318,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5216,
+          "ms": 4246,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 2,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T12:34:36.402Z",
-      "durationMs": 9858,
+      "checkedAt": "2026-12-22T12:50:19.693Z",
+      "durationMs": 10042,
       "history": [
         {
           "at": "2026-12-21T17:16:13.804Z",
@@ -372,6 +378,12 @@
           "at": "2026-12-22T12:34:36.253Z",
           "status": "partial",
           "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T12:50:19.583Z",
+          "status": "partial",
+          "ok": 2,
           "tested": 5
         }
       ]
