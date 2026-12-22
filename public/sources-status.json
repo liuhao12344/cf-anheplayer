@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T09:26:12.544Z",
-  "nextCheckAt": "2026-12-22T13:26:30.943Z",
+  "generatedAt": "2026-12-22T12:34:36.253Z",
+  "nextCheckAt": "2026-12-22T16:34:59.636Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 18401,
+  "durationMs": 23385,
   "summary": {
     "total": 2,
-    "available": 0,
-    "partial": 2,
+    "available": 1,
+    "partial": 1,
     "unavailable": 0,
     "untested": 0,
-    "platformsOk": 6,
+    "platformsOk": 9,
     "platformsTested": 10
   },
   "sources": [
@@ -30,7 +30,7 @@
       "description": "交流群组:https://t.me/yus_share",
       "homepage": "https://github.com/lyswhut/lx-music-desktop",
       "expire": null,
-      "status": "partial",
+      "status": "available",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -39,9 +39,9 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 4980,
-          "error": "拉流失败：HTTP 410",
+          "ok": true,
+          "ms": 7814,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 6585,
+          "ms": 7718,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 17767,
+          "ms": 6537,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 14504,
+          "ms": 18437,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,19 +84,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 17905,
+          "ms": 23123,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 5,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T09:26:12.883Z",
-      "durationMs": 18300,
+      "checkedAt": "2026-12-22T12:34:36.438Z",
+      "durationMs": 23367,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -235,6 +235,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 5
+        },
+        {
+          "at": "2026-12-22T12:34:36.253Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
         }
       ]
     },
@@ -262,8 +268,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 8165,
-          "error": "取流检测失败：HTTP 521",
+          "ms": 9736,
+          "error": "取流检测失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         },
@@ -272,9 +278,9 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 12760,
-          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
+          "ok": true,
+          "ms": 4295,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -284,7 +290,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2622,
+          "ms": 3155,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -294,9 +300,9 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 6238,
-          "error": "取流检测失败",
+          "ok": true,
+          "ms": 4183,
+          "error": null,
           "urlHost": null,
           "quality": "128k"
         },
@@ -306,19 +312,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3507,
+          "ms": 5216,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 2,
+        "ok": 4,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T09:26:12.861Z",
-      "durationMs": 12978,
+      "checkedAt": "2026-12-22T12:34:36.402Z",
+      "durationMs": 9858,
       "history": [
         {
           "at": "2026-12-21T17:16:13.804Z",
@@ -360,6 +366,12 @@
           "at": "2026-12-22T09:26:12.544Z",
           "status": "partial",
           "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T12:34:36.253Z",
+          "status": "partial",
+          "ok": 4,
           "tested": 5
         }
       ]
