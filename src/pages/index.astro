@@ -200,7 +200,7 @@ const faqItems = SOURCES_FAQ;
 
     <section class="container status-meta-row" aria-label="检测信息">
       <div><span>检测耗时</span><b>{fmtMs(status?.durationMs)}</b></div>
-      <div><span>检测间隔</span><b>{status?.intervalHours ?? 4} 小时</b></div>
+      <div><span>检测间隔</span><b>{status?.intervalHours ?? 1} 小时</b></div>
       <div class="meta-note">
         <span>判定规则</span>
         <b>初始化成功 + 至少一个平台能拉到音频</b>
@@ -386,7 +386,7 @@ const faqItems = SOURCES_FAQ;
         <li><b>加载音源</b>：本地脚本直接读取；在线音源先从链接下载最新版本，直连失败时自动改走镜像。</li>
         <li><b>请求取流</b>：对每个支持的平台，用固定测试歌曲调用音源的 <code>musicUrl</code> 接口。</li>
         <li><b>校验地址</b>：对返回的播放地址发起 Range 请求，确认能拿到音频数据而非错误页。</li>
-        <li><b>定时执行</b>：GitHub Actions 每 4 小时运行一次，结果自动提交并触发本站重新构建。</li>
+        <li><b>定时执行</b>：GitHub Actions 每 1 小时运行一次，结果自动提交并触发本站重新构建。</li>
       </ol>
       <p class="notes-foot">
         检测结果受音源上游接口、歌曲版权与网络环境影响，单次失败不代表音源永久不可用；建议结合最近多次记录判断。
