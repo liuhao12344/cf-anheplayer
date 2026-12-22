@@ -85,17 +85,11 @@ jobs:
         with:
           node-version: 22
 
-      # 带上 GITHUB_TOKEN 拉取，避免匿名限流让线上“累计下载”长期停在旧缓存
-      - name: 同步 Release 下载统计
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node -e 'import("./scripts/lib/prepare-releases.mjs").then(m => m.prepareReleases("."))'
-
       - name: 提交检测结果与下载统计
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/sources-status.json src/data/sources-status.json src/data/releases-cache.json
+          git add public/sources-status.json src/data/sources-status.json
           if git diff --cached --quiet; then
             echo "检测结果与下载统计无变化，跳过提交"
           else
