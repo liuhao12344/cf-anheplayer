@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T06:53:42.036Z",
-  "nextCheckAt": "2026-12-22T10:54:19.641Z",
+  "generatedAt": "2026-12-22T07:22:32.619Z",
+  "nextCheckAt": "2026-12-22T11:22:55.501Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 37606,
+  "durationMs": 22884,
   "summary": {
     "total": 2,
-    "available": 1,
-    "partial": 1,
+    "available": 0,
+    "partial": 2,
     "unavailable": 0,
     "untested": 0,
-    "platformsOk": 9,
+    "platformsOk": 7,
     "platformsTested": 10
   },
   "sources": [
@@ -40,7 +40,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5968,
+          "ms": 4890,
           "error": "拉流失败：HTTP 410",
           "urlHost": null,
           "quality": "128k"
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 6110,
+          "ms": 6297,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -62,7 +62,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3637,
+          "ms": 13246,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 37121,
+          "ms": 16929,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -84,7 +84,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 21310,
+          "ms": 22588,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -95,8 +95,8 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T06:53:42.228Z",
-      "durationMs": 37362,
+      "checkedAt": "2026-12-22T07:22:32.840Z",
+      "durationMs": 22870,
       "history": [
         {
           "at": "2026-12-20T11:46:45.436Z",
@@ -223,6 +223,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 5
+        },
+        {
+          "at": "2026-12-22T07:22:32.619Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 5
         }
       ]
     },
@@ -240,7 +246,7 @@
       "description": "聚合五平台与 MF 转 LX 上游的自定义音源（夏·立夏版）｜拾った光を、歌に還す。",
       "homepage": "https://github.com/Miao-moe/Lumen-Music-Source",
       "expire": null,
-      "status": "available",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -250,7 +256,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 9744,
+          "ms": 6828,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -260,9 +266,9 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 2725,
-          "error": null,
+          "ok": false,
+          "ms": 6853,
+          "error": "取流检测网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
         },
@@ -272,7 +278,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2153,
+          "ms": 2339,
           "error": null,
           "urlHost": null,
           "quality": "128k"
@@ -282,9 +288,9 @@
           "name": "酷狗",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 3159,
-          "error": null,
+          "ok": false,
+          "ms": 8226,
+          "error": "取流检测失败：HTTP 429",
           "urlHost": null,
           "quality": "128k"
         },
@@ -294,19 +300,19 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 4039,
+          "ms": 5064,
           "error": null,
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 5,
+        "ok": 3,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-22T06:53:42.208Z",
-      "durationMs": 9808,
+      "checkedAt": "2026-12-22T07:22:32.785Z",
+      "durationMs": 8369,
       "history": [
         {
           "at": "2026-12-21T17:16:13.804Z",
@@ -336,6 +342,12 @@
           "at": "2026-12-22T06:53:42.036Z",
           "status": "available",
           "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-22T07:22:32.619Z",
+          "status": "partial",
+          "ok": 3,
           "tested": 5
         }
       ]
