@@ -145,7 +145,6 @@ const itemListLd = {
 };
 
 const faqItems = SOURCES_FAQ;
-const faqLd = buildFaqLd(faqItems);
 ---
 
 <Layout
@@ -154,7 +153,7 @@ const faqLd = buildFaqLd(faqItems);
   keywords="洛雪音源, 洛雪音乐音源, 音源检测, 音源可用性, 洛雪音源列表, 自定义音源 js, 音乐音源监测"
   ogImage="/og/sources.png"
   ogImageAlt="洛雪音源可用性实时监测"
-  jsonLd={[itemListLd, faqLd]}
+  jsonLd={[itemListLd]}
   breadcrumbs={[{ name: "洛雪音源状态监测", path: "/sources/" }]}
 >
   <Nav current="sources" downloadHref="" githubUrl="https://github.com/raclen/cf-anheplayer" />
