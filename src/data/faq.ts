@@ -1,5 +1,4 @@
 // 音源状态页 FAQ 文案：页面可见区块与 FAQPage 结构化数据共用同一份，避免两处不一致。
-import type { FaqItem } from "@/utils/seo";
 
 /** 洛雪音源状态监测 */
 export const SOURCES_FAQ: FaqItem[] = [
